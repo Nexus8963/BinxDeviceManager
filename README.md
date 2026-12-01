@@ -1,6 +1,6 @@
 # Binx Device Manager
 
-Fast, lightweight native C++/Qt6 control center for configuring Logitech gaming mice on Linux — with no heavy background services.
+Fast, lightweight native C++/Qt6 control center for configuring Logitech gaming mice on Linux.
 
 ![Binx Device Manager — Device Overview](screenshots/01-device-overview-top.png)
 
