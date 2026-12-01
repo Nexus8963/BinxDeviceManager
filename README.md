@@ -2,6 +2,8 @@
 
 Fast, lightweight native C++/Qt6 control center for configuring Logitech gaming mice on Linux — with no heavy background services.
 
+![Binx Device Manager — Device Overview](screenshots/01-device-overview-top.png)
+
 ## Key Features
 - **DPI & Sensor Control:** Adjust DPI stages, active DPI, and USB polling rate (125–1000 Hz) with live hardware preview.
 - **Onboard Hardware Profiles:** Read, edit, back up, and safely flash profiles directly to your mouse's onboard memory.
@@ -9,6 +11,16 @@ Fast, lightweight native C++/Qt6 control center for configuring Logitech gaming 
 - **RGB Lighting & Freestyle Animations:** Customize RGB lighting effects, including 8-zone Freestyle timeline animations on supported models (such as G502 X PLUS).
 - **PC Macros:** Built-in macro recorder and background trigger listener.
 - **Multi-Language Interface:** Supports Danish, English, and more.
+
+## Screenshots
+
+| Side-View Mapping & RGB Lighting | 8-Zone Freestyle RGB Editor |
+| :---: | :---: |
+| ![Side View and RGB Lighting](screenshots/04-device-overview-side-rgb.png) | ![8-Zone Freestyle RGB Editor](screenshots/02-rgb-freestyle.png) |
+
+| Macro Recorder |
+| :---: |
+| ![Macro Recorder](screenshots/03-macro-recorder.png) |
 
 ## Supported Mice
 - **Logitech G502 X Series:** G502 X, G502 X LIGHTSPEED, G502 X PLUS
