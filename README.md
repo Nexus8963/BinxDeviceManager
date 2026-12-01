@@ -1,8 +1,30 @@
 # Binx Device Manager
 
-Fast, lightweight native C++/Qt6 control center for configuring Logitech gaming mice on Linux.
+Fast, lightweight native C++/Qt6 control center for configuring Logitech gaming mice on Linux — with no heavy background services.
 
 ![Binx Device Manager — Device Overview](screenshots/01-device-overview-top.png)
+
+## Download & Install
+
+Grab the latest release from the [**Releases page**](https://github.com/Nexus8963/BinxDeviceManager/releases/latest):
+
+### Ubuntu / Zorin OS / Linux Mint / Debian (`.deb` — Recommended)
+Download [`binx-device-manager_1.0.3_amd64.deb`](https://github.com/Nexus8963/BinxDeviceManager/releases/download/v1.0.3/binx-device-manager_1.0.3_amd64.deb) and double-click it — or install via terminal:
+```bash
+sudo apt install ./binx-device-manager_1.0.3_amd64.deb
+```
+> Includes automatic `udev` rules — your mouse and PC macros work immediately after installation with no extra setup.
+
+### Universal Linux — Flatpak (`.flatpak`)
+Works on Fedora, Nobara, Arch, SteamOS, Mint, Zorin OS, Ubuntu, and more. Download [`binx-device-manager_1.0.3_x86_64.flatpak`](https://github.com/Nexus8963/BinxDeviceManager/releases/download/v1.0.3/binx-device-manager_1.0.3_x86_64.flatpak) and run:
+```bash
+flatpak install --user ./binx-device-manager_1.0.3_x86_64.flatpak
+flatpak run io.github.nexus8963.BinxDeviceManager
+```
+*(First-time Flatpak users should also install the one-time udev rules below so the host grants `/dev/hidraw*` and `/dev/uinput` access.)*
+
+### Portable Archive (`.tar.gz`)
+Download [`binx-device-manager-1.0.3-beta-linux-x86_64.tar.gz`](https://github.com/Nexus8963/BinxDeviceManager/releases/download/v1.0.3/binx-device-manager-1.0.3-beta-linux-x86_64.tar.gz), extract it, and run `./install.sh`.
 
 ## Key Features
 - **DPI & Sensor Control:** Adjust DPI stages, active DPI, and USB polling rate (125–1000 Hz) with live hardware preview.
@@ -30,14 +52,14 @@ Fast, lightweight native C++/Qt6 control center for configuring Logitech gaming 
 - *More Logitech mice and keyboards coming in future releases.*
 
 ## Hardware Permissions (Linux udev)
-To allow non-root access to Logitech HID++ devices (`/dev/hidraw*`) and PC macros (`/dev/uinput`), install the udev rules once:
+The `.deb` package installs these automatically. For Flatpak or manual installs, run this one-time command so non-root users can access Logitech HID++ devices (`/dev/hidraw*`) and PC macros (`/dev/uinput`):
 
 ```bash
 printf 'ACTION=="add|change", KERNEL=="hidraw*", ATTRS{idVendor}=="046d", TAG+="uaccess", MODE="0666"\nACTION=="add|change", KERNEL=="event*", SUBSYSTEM=="input", ATTRS{idVendor}=="046d", TAG+="uaccess", MODE="0666"\nKERNEL=="uinput", SUBSYSTEM=="misc", TAG+="uaccess", MODE="0666", OPTIONS+="static_node=uinput"\n' | sudo tee /etc/udev/rules.d/70-logitech-hidpp.rules >/dev/null && sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 
 ## Feedback & Bug Reports
-Use **Help → Report a bug / Send feedback** inside the app, or email `binx1230@outlook.dk`.
+Use **Help → Report a bug / Send feedback** inside the app, or open an [Issue](https://github.com/Nexus8963/BinxDeviceManager/issues), or email `binx1230@outlook.dk`.
 
 ## License
 Proprietary Freeware — see [LICENSE](LICENSE) for full terms.
