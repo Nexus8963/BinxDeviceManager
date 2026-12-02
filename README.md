@@ -9,22 +9,22 @@ Fast, lightweight native C++/Qt6 control center for configuring Logitech gaming 
 Grab the latest release from the [**Releases page**](https://github.com/Nexus8963/BinxDeviceManager/releases/latest):
 
 ### Ubuntu / Zorin OS / Linux Mint / Debian (`.deb` — Recommended)
-Download [`binx-device-manager_1.0.3_amd64.deb`](https://github.com/Nexus8963/BinxDeviceManager/releases/download/v1.0.3/binx-device-manager_1.0.3_amd64.deb) and double-click it — or install via terminal:
+Download [`binx-device-manager_1.0.4_amd64.deb`](https://github.com/Nexus8963/BinxDeviceManager/releases/download/v1.0.4/binx-device-manager_1.0.4_amd64.deb) and double-click it — or install via terminal:
 ```bash
-sudo apt install ./binx-device-manager_1.0.3_amd64.deb
+sudo apt install ./binx-device-manager_1.0.4_amd64.deb
 ```
 > Includes automatic `udev` rules — your mouse and PC macros work immediately after installation with no extra setup.
 
 ### Universal Linux — Flatpak (`.flatpak`)
-Works on Fedora, Nobara, Arch, SteamOS, Mint, Zorin OS, Ubuntu, and more. Download [`binx-device-manager_1.0.3_x86_64.flatpak`](https://github.com/Nexus8963/BinxDeviceManager/releases/download/v1.0.3/binx-device-manager_1.0.3_x86_64.flatpak) and run:
+Works on Fedora, Nobara, Arch, SteamOS, Mint, Zorin OS, Ubuntu, and more. Download [`binx-device-manager_1.0.4_x86_64.flatpak`](https://github.com/Nexus8963/BinxDeviceManager/releases/download/v1.0.4/binx-device-manager_1.0.4_x86_64.flatpak) and run:
 ```bash
-flatpak install --user ./binx-device-manager_1.0.3_x86_64.flatpak
+flatpak install --user ./binx-device-manager_1.0.4_x86_64.flatpak
 flatpak run io.github.nexus8963.BinxDeviceManager
 ```
 *(First-time Flatpak users should also install the one-time udev rules below so the host grants `/dev/hidraw*` and `/dev/uinput` access.)*
 
 ### Portable Archive (`.tar.gz`)
-Download [`binx-device-manager-1.0.3-beta-linux-x86_64.tar.gz`](https://github.com/Nexus8963/BinxDeviceManager/releases/download/v1.0.3/binx-device-manager-1.0.3-beta-linux-x86_64.tar.gz), extract it, and run `./install.sh`.
+Download [`binx-device-manager-1.0.4-beta-linux-x86_64.tar.gz`](https://github.com/Nexus8963/BinxDeviceManager/releases/download/v1.0.4/binx-device-manager-1.0.4-beta-linux-x86_64.tar.gz), extract it, and run `./install.sh`.
 
 ## Key Features
 - **DPI & Sensor Control:** Adjust DPI stages, active DPI, and USB polling rate (125–1000 Hz) with live hardware preview.
