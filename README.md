@@ -44,6 +44,9 @@ Download [`binx-device-manager-1.0.6-beta-linux-x86_64.tar.gz`](https://github.c
 
 ## Screenshots
 
+### Keyboard Overview & Live RGB (Logitech G815 LIGHTSYNC)
+![Keyboard Overview — Logitech G815 LIGHTSYNC](screenshots/06-keyboard-overview.png)
+
 | Side-View Mapping & RGB Lighting | 8-Zone Freestyle RGB Editor |
 | :---: | :---: |
 | ![Side View and RGB Lighting](screenshots/04-device-overview-side-rgb.png) | ![8-Zone Freestyle RGB Editor](screenshots/02-rgb-freestyle.png) |
