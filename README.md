@@ -25,13 +25,10 @@ flatpak run io.github.nexus8963.BinxDeviceManager
 ```
 *(First-time Flatpak users should also install the one-time udev rules below so the host grants `/dev/hidraw*` and `/dev/uinput` access.)*
 
-### Snap Store (Beta)
-```bash
-sudo snap install binx-device-manager --beta
-```
-
 ### Portable Archive (`.tar.gz`)
 Download [`binx-device-manager-1.0.6-beta-linux-x86_64.tar.gz`](https://github.com/Nexus8963/BinxDeviceManager/releases/download/v1.0.6/binx-device-manager-1.0.6-beta-linux-x86_64.tar.gz), extract it, and run `./install.sh`.
+
+> **Note on Snap:** The Snap Store release is temporarily paused while `snapd` adds proper desktop `/dev/hidraw*` support under strict confinement. Use `.deb`, `.flatpak`, or `.tar.gz` in the meantime.
 
 ## Key Features
 - **DPI & Sensor Control:** Adjust DPI stages, active DPI, Sniper DPI Shift, Lightforce switch mode, and USB polling rate (125–1000 Hz) with live hardware preview.
